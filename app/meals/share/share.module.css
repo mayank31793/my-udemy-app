@@ -1,0 +1,14 @@
+.shareMeal h1{
+    font-size: 28px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.shareMeal input{
+    background-color: #fff;
+    border:1px solid #eee;
+}
+
+.shareMeal button{
+    background-color: #c2b115;
+}

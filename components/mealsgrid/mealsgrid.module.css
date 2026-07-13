@@ -1,0 +1,14 @@
+.mymealsgrid{
+    display: grid;
+    grid-template-columns: 1fr 1fr  1fr;
+    grid-template-rows: 1fr 1fr  1fr;
+    place-items: center;
+    gap: 20px;
+}
+
+.mymealsgrid div{
+    border:1px solid red;
+    width: 200px;
+    padding:10px;
+    border-radius: 6px;
+}
